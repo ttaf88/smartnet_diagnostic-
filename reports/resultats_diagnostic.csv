@@ -1,0 +1,5 @@
+Modèle,Accuracy,F1 macro,F1 macro (moy. des 5 plis)
+Random Forest,0.969,0.956,0.916 ± 0.069
+Gradient Boosting,0.964,0.947,0.871 ± 0.092
+KNN,0.963,0.943,0.865 ± 0.107
+Régression logistique,0.928,0.879,0.808 ± 0.092
